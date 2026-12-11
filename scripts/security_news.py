@@ -12,13 +12,19 @@ import xml.etree.ElementTree as ET
 
 SOURCES = [
  ('CSB - Notícias', 'Acidentes e investigações',
-  'https://www.csb.gov/rss/news.aspx'),
+ 'https://www.csb.gov/rss/news.aspx'),
  ('OSHA - Comunicados', 'Regulação e fiscalização',
  'https://www.osha.gov/news/newsreleases.xml'),
+ ('JPT - Process Safety', 'Segurança de processos',
+ 'https://jpt.spe.org/process-safety-atom-feed-for-web-content'),
+ ('ISHN', 'Segurança industrial',
+ 'https://www.ishn.com/rss/articles'),
 ]
 DOMAINS = {
  "CSB - Notícias": ["www.csb.gov", "csb.gov"],
  "OSHA - Comunicados": ["www.osha.gov", "osha.gov"],
+ "JPT - Process Safety": ["jpt.spe.org"],
+ "ISHN": ["www.ishn.com"],
 }
 def allowed(url, hosts):
     try:
