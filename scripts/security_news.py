@@ -12,9 +12,7 @@ import xml.etree.ElementTree as ET
 
 SOURCES = [
  ('CSB', 'Segurança de processos',
- 'https://www.csb.gov/rss/news.aspx?CategoryId=60'),
- ('OSHA', 'Segurança industrial',
- 'https://www.osha.gov/news/newsreleases.xml'),
+ 'https://www.csb.gov/rss/news.aspx'),
  ('ISHN', 'Segurança industrial',
  'https://www.ishn.com/rss/articles'),
  ('Safety+Health', 'Segurança industrial',
@@ -22,7 +20,6 @@ SOURCES = [
 ]
 DOMAINS = {
  "CSB": ["www.csb.gov", "csb.gov"],
- "OSHA": ["www.osha.gov", "osha.gov"],
  "ISHN": ["www.ishn.com"],
  "Safety+Health": ["www.safetyandhealthmagazine.com"],
 }
