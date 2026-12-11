@@ -1,11 +1,20 @@
 [
   {
-    "title": "HyperText Mischief Language",
-    "url": "https://portswigger.net/research/hypertext-mischief-language",
-    "summary": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflow HTML entities until a sanitizer falls",
-    "date": "2026-12-02T14:30:00+00:00",
-    "source": "PortSwigger",
-    "category": "Pesquisa e exploração",
+    "title": "Casella Vortex 3E Air Sampling Pump",
+    "url": "https://www.ishn.com/articles/115821-casella-vortex-3e-air-sampling-pump",
+    "summary": "Casella launches Vortex™ 3E Air Sampling Pump.",
+    "date": "2026-12-02T15:00:00+00:00",
+    "source": "ISHN",
+    "category": "Segurança industrial",
+    "day": "2026-12-02"
+  },
+  {
+    "title": "Ergodyne to Acquire Thersty Hydration Products",
+    "url": "https://www.ishn.com/articles/115820-ergodyne-to-acquire-thersty-hydration-products",
+    "summary": "Ergodyne announced that it has entered into a definitive agreement to acquire Thersty Hydration Products Ltd., a rapidly growing Canadian-based electrolyte hydration solutions company.",
+    "date": "2026-12-02T13:00:00+00:00",
+    "source": "ISHN",
+    "category": "Segurança industrial",
     "day": "2026-12-02"
   }
 ]

@@ -1,11 +1,20 @@
 [
   {
-    "title": "Answering your questions about Anthropic's lattice cryptography results",
-    "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
-    "summary": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or",
-    "date": "2026-12-01T18:30:00+00:00",
-    "source": "Trail of Bits",
-    "category": "Segurança de software",
+    "title": "Grainger Recognizes 20 Years of Inventory Management Innovation With KeepStock",
+    "url": "https://www.ishn.com/articles/115819-grainger-recognizes-20-years-of-inventory-management-innovation-with-keepstock",
+    "summary": "Grainger, a leading broad line distributor of maintenance, repair and operating (MRO) products and services, marked the 20th anniversary of KeepStock®, its suite of best-in-class inventory management solutions designed to help customers improve product availability, streamline operations and reduce inventory-related costs.",
+    "date": "2026-12-01T15:00:00+00:00",
+    "source": "ISHN",
+    "category": "Segurança industrial",
+    "day": "2026-12-01"
+  },
+  {
+    "title": "Enhesa Earns EcoVadis Gold Medal",
+    "url": "https://www.ishn.com/articles/115818-enhesa-earns-ecovadis-gold-medal",
+    "summary": "Enhesa, the global leader in regulatory intelligence trusted by the leading Fortune Global 500 companies, announced it has been awarded a Gold Medal by EcoVadis, the globally trusted provider of business sustainability ratings.",
+    "date": "2026-12-01T13:00:00+00:00",
+    "source": "ISHN",
+    "category": "Segurança industrial",
     "day": "2026-12-01"
   }
 ]
