@@ -11,15 +11,15 @@ from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 SOURCES = [
-    ('Daily Launch', 'Lançamentos e tecnologia', 'https://dailylaunch.org/rss.xml'),
-    ('PortSwigger', 'Pesquisa e exploração', 'https://portswigger.net/research/rss'),
-    ('Project Zero', 'Pesquisa e exploração', 'https://googleprojectzero.blogspot.com/feeds/posts/default'),
-    ('Trail of Bits', 'Segurança de software', 'https://blog.trailofbits.com/feed/'),
-    ('Kali Linux', 'Ferramentas de pentest', 'https://www.kali.org/rss.xml'),
-    ('watchTowr Labs', 'Pesquisa e exploração', 'https://labs.watchtowr.com/rss/'),
-    ('Assetnote / Searchlight Cyber', 'Pesquisa e exploração', 'https://www.slcyber.io/research/feed/'),
+ ('CSB - Notícias', 'Acidentes e investigações',
+  'https://www.csb.gov/rss/news.aspx'),
+ ('OSHA - Comunicados', 'Regulação e fiscalização',
+ 'https://www.osha.gov/news/newsreleases.xml'),
 ]
-DOMAINS = {"Daily Launch":["dailylaunch.org"],"PortSwigger":["portswigger.net"],"Project Zero":["projectzero.google","googleprojectzero.blogspot.com"],"Trail of Bits":["blog.trailofbits.com"],"Kali Linux":["www.kali.org"],"watchTowr Labs":["labs.watchtowr.com"],"Assetnote / Searchlight Cyber":["www.slcyber.io"]}
+DOMAINS = {
+ "CSB - Notícias": ["www.csb.gov", "csb.gov"],
+ "OSHA - Comunicados": ["www.osha.gov", "osha.gov"],
+}
 def allowed(url, hosts):
     try:
         u = urlsplit(url)
