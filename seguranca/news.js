@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const domains={"CSB - Notícias":["www.csb.gov","csb.gov"],"OSHA - Comunicados":["www.osha.gov","osha.gov"]};
+const domains={"CSB - Notícias":["www.csb.gov","csb.gov"],"OSHA - Comunicados":["www.osha.gov","osha.gov"],"JPT - Process Safety":["jpt.spe.org"],"ISHN":["www.ishn.com"]};
 function safeLink(x){try{const u=new URL(x.url);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&Object.hasOwn(domains,x.source)&&domains[x.source].includes(u.hostname)?u:null;}catch{return null;}}
 let items=[], note='', loading=null, ready=false, allDays=true;
 function dayOf(value){const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(value);const get=t=>parts.find(p=>p.type===t).value;return get('year')+'-'+get('month')+'-'+get('day');}
