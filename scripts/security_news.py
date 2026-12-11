@@ -11,20 +11,20 @@ from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 SOURCES = [
- ('CSB - Notícias', 'Acidentes e investigações',
- 'https://www.csb.gov/rss/news.aspx'),
- ('OSHA - Comunicados', 'Regulação e fiscalização',
+ ('CSB', 'Segurança de processos',
+ 'https://www.csb.gov/rss/news.aspx?CategoryId=60'),
+ ('OSHA', 'Segurança industrial',
  'https://www.osha.gov/news/newsreleases.xml'),
- ('JPT - Process Safety', 'Segurança de processos',
- 'https://jpt.spe.org/process-safety-atom-feed-for-web-content'),
  ('ISHN', 'Segurança industrial',
  'https://www.ishn.com/rss/articles'),
+ ('Safety+Health', 'Segurança industrial',
+ 'https://www.safetyandhealthmagazine.com/category/news/feed/'),
 ]
 DOMAINS = {
- "CSB - Notícias": ["www.csb.gov", "csb.gov"],
- "OSHA - Comunicados": ["www.osha.gov", "osha.gov"],
- "JPT - Process Safety": ["jpt.spe.org"],
+ "CSB": ["www.csb.gov", "csb.gov"],
+ "OSHA": ["www.osha.gov", "osha.gov"],
  "ISHN": ["www.ishn.com"],
+ "Safety+Health": ["www.safetyandhealthmagazine.com"],
 }
 def allowed(url, hosts):
     try:
